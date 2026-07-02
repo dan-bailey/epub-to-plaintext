@@ -1,0 +1,10 @@
+# macOS cruft
+.DS_Store
+
+# source/result folders
+src/
+output/
+
+# virtual environment
+venv/
+.venv/
